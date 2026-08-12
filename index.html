@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Lanches do Gordão 🍔</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="logo">
+      🍔 Lanches do Gordão
+    </div>
+
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#checkout">Pedido</a>
+    </nav>
+
+    <button class="cart-button" onclick="openCart()">
+      🛒 Carrinho
+      <span id="cartCount">0</span>
+    </button>
+  </header>
+
+
+  <!-- INÍCIO -->
+  <section class="hero" id="inicio">
+
+    <div class="hero-content">
+
+      <span class="hero-small">
+        🍔 HAMBÚRGUERIA ARTESANAL
+      </span>
+
+      <h1>
+        Lanches do <strong>Gordão</strong>
+      </h1>
+
+      <p>
+        O lanche que mata a fome de verdade! 🔥
+      </p>
+
+      <a href="#cardapio" class="hero-button">
+        VER CARDÁPIO
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- INFORMAÇÕES -->
+  <section class="info">
+
+    <div class="info-card">
+      <span>📞</span>
+
+      <div>
+        <h3>Faça seu pedido</h3>
+        <p>(41) 99999-9999</p>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <span>📍</span>
+
+      <div>
+        <h3>Onde estamos</h3>
+        <p>Rua dos Lanches, 123</p>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <span>🕐</span>
+
+      <div>
+        <h3>Funcionamento</h3>
+        <p>Terça a Domingo — 18h às 23h</p>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- CARDÁPIO -->
+  <main class="menu" id="cardapio">
+
+    <div class="section-title">
+
+      <span>🍔 ESCOLHA SEU LANCHE</span>
+
+      <h2>
+        Nosso Cardápio
+      </h2>
+
+      <p>
+        Preparado na hora, caprichado e cheio de sabor.
+      </p>
+
+    </div>
+
+
+    <!-- HAMBÚRGUERES -->
+    <h3 class="category-title">
+      🍔 Hambúrgueres
+    </h3>
+
+    <div class="products">
+
+
+      <!-- PRODUTO 1 -->
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"
+          alt="Gordão Clássico"
+        >
+
+        <div class="product-content">
+
+          <h3>Gordão Clássico</h3>
+
+          <p>
+            Pão, hambúrguer artesanal, queijo,
+            alface, tomate e molho especial.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 19,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Gordão Clássico',
+                19.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUTO 2 -->
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=700&q=80"
+          alt="Gordão Bacon"
+        >
+
+        <div class="product-content">
+
+          <h3>Gordão Bacon</h3>
+
+          <p>
+            Hambúrguer artesanal, cheddar,
+            bacon crocante e molho especial.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 24,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Gordão Bacon',
+                24.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUTO 3 -->
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80"
+          alt="Gordão Duplo"
+        >
+
+        <div class="product-content">
+
+          <h3>Gordão Duplo</h3>
+
+          <p>
+            Dois hambúrgueres, queijo duplo,
+            bacon e cebola caramelizada.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 29,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Gordão Duplo',
+                29.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <!-- PRODUTO 4 -->
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=700&q=80"
+          alt="Gordão Especial"
+        >
+
+        <div class="product-content">
+
+          <h3>Gordão Especial</h3>
+
+          <p>
+            Dois hambúrgueres, cheddar, bacon,
+            ovo, cebola e molho especial.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 34,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Gordão Especial',
+                34.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- COMBOS -->
+    <h3 class="category-title">
+      🍟 Combos
+    </h3>
+
+    <div class="products">
+
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=80"
+          alt="Combo Clássico"
+        >
+
+        <div class="product-content">
+
+          <h3>Combo Clássico</h3>
+
+          <p>
+            Hambúrguer + batata frita + refrigerante.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 27,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Combo Clássico',
+                27.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+          alt="Combo Bacon"
+        >
+
+        <div class="product-content">
+
+          <h3>Combo Bacon</h3>
+
+          <p>
+            Hambúrguer Bacon + batata frita + refrigerante.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 32,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Combo Bacon',
+                32.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=700&q=80"
+          alt="Combo Gordão"
+        >
+
+        <div class="product-content">
+
+          <h3>Combo Gordão</h3>
+
+          <p>
+            Hambúrguer especial + batata grande + refrigerante.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 39,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Combo Gordão',
+                39.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- PORÇÕES -->
+    <h3 class="category-title">
+      🍟 Porções
+    </h3>
+
+    <div class="products">
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=80"
+          alt="Batata Frita"
+        >
+
+        <div class="product-content">
+
+          <h3>Batata Frita</h3>
+
+          <p>
+            Porção crocante de batata frita.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 12,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Batata Frita',
+                12.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=700&q=80"
+          alt="Batata com Cheddar e Bacon"
+        >
+
+        <div class="product-content">
+
+          <h3>Cebola Empanada</h3>
+
+          <p>
+            Cebola crocante empanada.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 18,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Batata Cheddar e Bacon',
+                18.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=700&q=80"
+          alt="Nuggets"
+        >
+
+        <div class="product-content">
+
+          <h3>Nuggets</h3>
+
+          <p>
+            Porção de nuggets crocantes.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 14,90
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Nuggets',
+                14.90,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+
+    <!-- BEBIDAS -->
+    <h3 class="category-title">
+      🥤 Bebidas
+    </h3>
+
+    <div class="products">
+
+      <article class="product">
+
+      <img
+  src="https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=700&q=80"
+  alt="Coca-Cola Lata"
+>
+
+        <div class="product-content">
+
+          <h3>Coca-Cola Lata</h3>
+
+          <p>
+            Refrigerante gelado.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 6,00
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Coca-Cola Lata',
+                6,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+
+       <img
+  src="https://images.unsplash.com/photo-1629203849820-fdd70d49c38e?auto=format&fit=crop&w=700&q=80"
+  alt="Guaraná Lata Gelado"
+>
+        <div class="product-content">
+
+          <h3>Pepsi Lata</h3>
+
+          <p>
+            Refrigerante gelado.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 6,00
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Guaraná Lata',
+                6,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+<img
+  src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=700&q=80"
+  alt="Garrafa de água mineral 500ml"
+>
+
+        <div class="product-content">
+
+          <h3>Água</h3>
+  
+        
+          <p>
+            Água mineral.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 4,00
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Água',
+                4,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="product">
+
+        <img
+          src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=80"
+          alt="Suco"
+        >
+
+        <div class="product-content">
+
+          <h3>Suco Natural</h3>
+
+          <p>
+            Suco natural gelado.
+          </p>
+
+          <div class="product-bottom">
+
+            <strong class="price">
+              R$ 7,00
+            </strong>
+
+            <button
+              class="add-button"
+              onclick="addToCart(
+                'Suco Natural',
+                7,
+                this.closest('.product').querySelector('img').src
+              )"
+            >
+              + Adicionar
+            </button>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+  <!-- FINALIZAÇÃO -->
+  <section class="checkout" id="checkout">
+
+    <div class="checkout-container">
+
+      <div class="checkout-title">
+        <span>SEU PEDIDO</span>
+        <h2>Finalizar Pedido</h2>
+      </div>
+
+
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label>Nome *</label>
+          <input
+            type="text"
+            id="nome"
+            placeholder="Seu nome"
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label>Telefone *</label>
+          <input
+            type="tel"
+            id="telefone"
+            placeholder="(41) 99999-9999"
+          >
+        </div>
+
+
+        <div class="form-group full">
+          <label>Endereço *</label>
+          <input
+            type="text"
+            id="endereco"
+            placeholder="Rua, Avenida..."
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label>Número *</label>
+          <input
+            type="text"
+            id="numero"
+            placeholder="123"
+          >
+        </div>
+
+
+        <div class="form-group">
+          <label>Bairro *</label>
+          <input
+            type="text"
+            id="bairro"
+            placeholder="Seu bairro"
+          >
+        </div>
+
+
+        <div class="form-group full">
+          <label>Complemento</label>
+          <input
+            type="text"
+            id="complemento"
+            placeholder="Apartamento, casa..."
+          >
+        </div>
+
+
+        <div class="form-group full">
+          <label>Observação</label>
+
+          <textarea
+            id="observacao"
+            placeholder="Ex: sem cebola, molho separado..."
+          ></textarea>
+
+        </div>
+
+      </div>
+
+
+      <!-- PAGAMENTO -->
+      <div class="payment-section">
+
+        <h3>
+          Forma de pagamento
+        </h3>
+
+        <div class="payment-options">
+
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="pagamento"
+              value="Cartão de crédito"
+              onchange="paymentChanged(this)"
+            >
+            💳
+            <span>Crédito</span>
+          </label>
+
+
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="pagamento"
+              value="Cartão de débito"
+              onchange="paymentChanged(this)"
+            >
+            💳
+            <span>Débito</span>
+          </label>
+
+
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="pagamento"
+              value="Pix"
+              onchange="paymentChanged(this)"
+            >
+            📱
+            <span>Pix</span>
+          </label>
+
+
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="pagamento"
+              value="Dinheiro"
+              onchange="paymentChanged(this)"
+            >
+            💵
+            <span>Dinheiro</span>
+          </label>
+
+        </div>
+
+
+        <div id="trocoArea">
+
+          <label>
+            Troco para quanto?
+          </label>
+
+          <input
+            type="number"
+            id="troco"
+            placeholder="Ex: 50"
+          >
+
+        </div>
+
+
+        <div id="pixArea">
+
+          <strong>
+            📱 Pagamento via Pix
+          </strong>
+
+          <p>
+            Chave Pix:
+            <strong>pix@lanchesdogordao.com</strong>
+          </p>
+
+          <small>
+            Envie o comprovante pelo WhatsApp após realizar o pagamento.
+          </small>
+
+        </div>
+
+      </div>
+
+
+      <!-- RESUMO -->
+      <div class="order-summary">
+
+        <h3>
+          Resumo do pedido
+        </h3>
+
+        <div id="checkoutItems">
+          Nenhum produto adicionado.
+        </div>
+
+        <hr>
+
+        <div class="total-line">
+          <span>Subtotal</span>
+          <strong id="checkoutSubtotal">
+            R$ 0,00
+          </strong>
+        </div>
+
+        <div class="total-line">
+          <span>Entrega</span>
+          <strong>
+            R$ 5,00
+          </strong>
+        </div>
+
+        <div class="total-line total-final">
+          <span>Total</span>
+
+          <strong id="checkoutTotal">
+            R$ 5,00
+          </strong>
+        </div>
+
+      </div>
+
+
+      <button
+        class="confirm-button"
+        onclick="finishOrder()"
+      >
+        🍔 CONFIRMAR PEDIDO PELO WHATSAPP
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <!-- RODAPÉ -->
+  <footer>
+
+    <div class="footer-logo">
+      🍔 Lanches do Gordão
+    </div>
+
+    <p>
+      O lanche que mata a fome de verdade!
+    </p>
+
+    <div class="footer-info">
+      <span>📞 (41) 99999-9999</span>
+      <span>📍 Rua dos Lanches, 123</span>
+      <span>🕐 18h às 23h</span>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 Lanches do Gordão
+    </div>
+
+  </footer>
+
+
+  <!-- CARRINHO -->
+  <div
+    class="cart-overlay"
+    id="cartOverlay"
+  >
+
+    <aside class="cart">
+
+      <div class="cart-header">
+
+        <div>
+          <span>SEU PEDIDO</span>
+          <h2>🛒 Carrinho</h2>
+        </div>
+
+        <button
+          class="close-cart"
+          onclick="closeCart()"
+        >
+          ✕
+        </button>
+
+      </div>
+
+
+      <div id="cartItems"></div>
+
+
+      <div class="cart-total">
+
+        <div class="total-line">
+          <span>Subtotal</span>
+
+          <strong id="cartSubtotal">
+            R$ 0,00
+          </strong>
+        </div>
+
+
+        <div class="total-line">
+          <span>Entrega</span>
+
+          <strong>
+            R$ 5,00
+          </strong>
+        </div>
+
+
+        <div class="total-line total-final">
+
+          <span>Total</span>
+
+          <strong id="cartTotal">
+            R$ 5,00
+          </strong>
+
+        </div>
+
+
+        <button
+          class="checkout-button"
+          onclick="goToCheckout()"
+        >
+          FINALIZAR PEDIDO
+        </button>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+
+  <!-- NOTIFICAÇÃO -->
+  <div
+    class="toast"
+    id="toast"
+  >
+    🍔 Produto adicionado!
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
